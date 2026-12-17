@@ -1,0 +1,102 @@
+rows 5049 stations 9 2024-01-01 2025-12-31
+{
+ "LOSO": {
+  "mean": {
+   "R2": -0.013,
+   "RMSE": 23.0,
+   "MAE": 15.5
+  },
+  "monthly_clim": {
+   "R2": 0.1,
+   "RMSE": 21.7,
+   "MAE": 14.0
+  },
+  "linear_met": {
+   "R2": 0.119,
+   "RMSE": 21.5,
+   "MAE": 13.8
+  },
+  "lgbm_met": {
+   "R2": 0.002,
+   "RMSE": 22.9,
+   "MAE": 14.6
+  }
+ },
+ "TEMPORAL_2024to2025": {
+  "mean": {
+   "R2": -0.005,
+   "RMSE": 21.5,
+   "MAE": 14.5
+  },
+  "monthly_clim": {
+   "R2": 0.111,
+   "RMSE": 20.2,
+   "MAE": 13.4
+  },
+  "linear_met": {
+   "R2": 0.118,
+   "RMSE": 20.1,
+   "MAE": 13.6
+  },
+  "lgbm_met": {
+   "R2": -0.395,
+   "RMSE": 25.3,
+   "MAE": 18.0
+  }
+ },
+ "LOSO_plus_TEMPORAL": {
+  "mean": {
+   "R2": -0.003,
+   "RMSE": 21.5,
+   "MAE": 14.6
+  },
+  "monthly_clim": {
+   "R2": 0.096,
+   "RMSE": 20.4,
+   "MAE": 13.5
+  },
+  "linear_met": {
+   "R2": -0.224,
+   "RMSE": 23.7,
+   "MAE": 16.6
+  },
+  "lgbm_met": {
+   "R2": -0.46,
+   "RMSE": 25.9,
+   "MAE": 18.4
+  }
+ },
+ "RANDOM_SPLIT_leaky": {
+  "mean": {
+   "R2": -0.002,
+   "RMSE": 24.8,
+   "MAE": 15.6
+  },
+  "monthly_clim": {
+   "R2": 0.156,
+   "RMSE": 22.8,
+   "MAE": 13.7
+  },
+  "linear_met": {
+   "R2": 0.17,
+   "RMSE": 22.6,
+   "MAE": 13.6
+  },
+  "lgbm_met": {
+   "R2": 0.392,
+   "RMSE": 19.4,
+   "MAE": 11.5
+  }
+ }
+}
+                     count  mean   std
+station                               
+Alandur Bus Depot      618  36.5  36.8
+Arumbakkam             594  29.9  26.6
+Gandhi Nagar_Ennore     82  36.8  19.8
+Kodungaiyur            692  20.8  17.1
+Manali                 586  28.4  18.3
+Manali Village         451  19.6  17.6
+Perungudi              696  27.8  21.3
+Royapuram              647  26.0  16.6
+Velachery Res. Area    683  28.6  17.4

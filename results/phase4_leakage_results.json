@@ -1,0 +1,51 @@
+{
+ "n": 1608,
+ "target_SD_ug_m3": 20.1,
+ "target_mean": 27.4,
+ "share_of_variance_between_stations": 0.061,
+ "R2": {
+  "random 10-fold (rows) | ridge": {
+   "R2": 0.271,
+   "within_R2": 0.162,
+   "RMSE": 17.2,
+   "n": 1608
+  },
+  "random 10-fold (rows) | lgbm": {
+   "R2": 0.361,
+   "within_R2": 0.251,
+   "RMSE": 16.1,
+   "n": 1608
+  },
+  "station-grouped (LOSO) | ridge": {
+   "R2": 0.233,
+   "within_R2": 0.138,
+   "RMSE": 17.6,
+   "n": 1608
+  },
+  "station-grouped (LOSO) | lgbm": {
+   "R2": 0.298,
+   "within_R2": 0.195,
+   "RMSE": 16.8,
+   "n": 1608
+  },
+  "temporal (2024->2025) | ridge": {
+   "R2": 0.255,
+   "within_R2": 0.102,
+   "RMSE": 16.5,
+   "n": 757
+  },
+  "temporal (2024->2025) | lgbm": {
+   "R2": -0.001,
+   "within_R2": -0.036,
+   "RMSE": 19.2,
+   "n": 757
+  }
+ },
+ "lgbm_temporal_sensitivity": {
+  "raw AOD | NaN left to LightGBM": 0.123,
+  "raw AOD | NaN median-filled": -0.001,
+  "dry AOD | NaN left to LightGBM": 0.223,
+  "dry AOD | NaN median-filled": 0.071
+ },
+ "blh_missing_fraction": 0.402
+}

@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+requests
+matplotlib
+# only for re-downloading satellite data (./run.sh --refresh):
+pyhdf   # MODIS HDF4
+h5py    # VIIRS HDF5

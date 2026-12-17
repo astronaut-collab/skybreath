@@ -1,0 +1,48 @@
+{
+ "station_days_with_both_files": 6363,
+ "coverage_MODIS": 0.319,
+ "coverage_VIIRS": 0.085,
+ "coverage_either": 0.376,
+ "coverage_both": 0.027,
+ "paired": {
+  "n": 172,
+  "r_MODIS_vs_VIIRS": 0.132,
+  "mean_MODIS": 0.455,
+  "mean_VIIRS": 0.082,
+  "bias_VIIRS_minus_MODIS": -0.374,
+  "RMSD": 0.424,
+  "slope": 0.021
+ },
+ "corr_with_PM25": {
+  "MODIS": 0.34,
+  "VIIRS": 0.007,
+  "combined (either)": 0.318
+ },
+ "ridge_AOD+season": {
+  "MODIS only (its own valid days)": {
+   "n": 1571,
+   "LOSO_R2": 0.197,
+   "TEMPORAL_R2": 0.198
+  },
+  "VIIRS only (its own valid days)": {
+   "n": 415,
+   "LOSO_R2": 0.04,
+   "TEMPORAL_R2": 0.013
+  },
+  "MODIS on days both valid": {
+   "n": 134,
+   "LOSO_R2": -0.001,
+   "TEMPORAL_R2": -0.23
+  },
+  "VIIRS on days both valid": {
+   "n": 134,
+   "LOSO_R2": -0.038,
+   "TEMPORAL_R2": -0.303
+  },
+  "Combined MODIS+VIIRS (either valid)": {
+   "n": 1852,
+   "LOSO_R2": 0.178,
+   "TEMPORAL_R2": 0.188
+  }
+ }
+}

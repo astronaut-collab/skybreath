@@ -1,0 +1,144 @@
+{
+ "LOSO": {
+  "mean": {
+   "R2": -0.016,
+   "RMSE": 20.2,
+   "MAE": 14.3
+  },
+  "monthly_clim": {
+   "R2": 0.107,
+   "RMSE": 19.0,
+   "MAE": 13.5
+  },
+  "ridge floor_ERA5(met+season)": {
+   "R2": 0.173,
+   "RMSE": 18.3,
+   "MAE": 12.9
+  },
+  "ridge AOD+season": {
+   "R2": 0.189,
+   "RMSE": 18.1,
+   "MAE": 12.8
+  },
+  "ridge AODdry+season": {
+   "R2": 0.199,
+   "RMSE": 18.0,
+   "MAE": 12.6
+  },
+  "ridge AODdry+ERA5": {
+   "R2": 0.228,
+   "RMSE": 17.6,
+   "MAE": 12.2
+  },
+  "ridge AOD/BLH+season": {
+   "R2": 0.113,
+   "RMSE": 18.9,
+   "MAE": 13.5
+  },
+  "lgbm AODdry+ERA5": {
+   "R2": 0.291,
+   "RMSE": 16.9,
+   "MAE": 11.7
+  }
+ },
+ "TEMPORAL_2024to2025": {
+  "mean": {
+   "R2": -0.029,
+   "RMSE": 19.4,
+   "MAE": 13.9
+  },
+  "monthly_clim": {
+   "R2": -0.075,
+   "RMSE": 19.9,
+   "MAE": 14.4
+  },
+  "ridge floor_ERA5(met+season)": {
+   "R2": 0.142,
+   "RMSE": 17.7,
+   "MAE": 13.8
+  },
+  "ridge AOD+season": {
+   "R2": 0.211,
+   "RMSE": 17.0,
+   "MAE": 13.1
+  },
+  "ridge AODdry+season": {
+   "R2": 0.236,
+   "RMSE": 16.8,
+   "MAE": 12.8
+  },
+  "ridge AODdry+ERA5": {
+   "R2": 0.252,
+   "RMSE": 16.6,
+   "MAE": 12.8
+  },
+  "ridge AOD/BLH+season": {
+   "R2": 0.105,
+   "RMSE": 18.1,
+   "MAE": 13.9
+  },
+  "lgbm AODdry+ERA5": {
+   "R2": 0.223,
+   "RMSE": 16.9,
+   "MAE": 12.8
+  }
+ },
+ "LOSO_plus_TEMPORAL": {
+  "mean": {
+   "R2": -0.03,
+   "RMSE": 19.4,
+   "MAE": 14.0
+  },
+  "monthly_clim": {
+   "R2": -0.094,
+   "RMSE": 20.0,
+   "MAE": 14.5
+  },
+  "ridge floor_ERA5(met+season)": {
+   "R2": 0.142,
+   "RMSE": 17.8,
+   "MAE": 13.8
+  },
+  "ridge AOD+season": {
+   "R2": 0.197,
+   "RMSE": 17.2,
+   "MAE": 13.2
+  },
+  "ridge AODdry+season": {
+   "R2": 0.223,
+   "RMSE": 16.9,
+   "MAE": 13.0
+  },
+  "ridge AODdry+ERA5": {
+   "R2": 0.246,
+   "RMSE": 16.6,
+   "MAE": 12.9
+  },
+  "ridge AOD/BLH+season": {
+   "R2": 0.091,
+   "RMSE": 18.3,
+   "MAE": 14.1
+  },
+  "lgbm AODdry+ERA5": {
+   "R2": 0.172,
+   "RMSE": 17.4,
+   "MAE": 13.2
+  }
+ },
+ "n_test_rows": {
+  "LOSO": 1608,
+  "TEMPORAL": 757,
+  "BOTH": 755
+ },
+ "CONFORMAL_90_ridge_AODdry+season": {
+  "half_width_ug_m3": 35.6,
+  "test_coverage": 0.96,
+  "n_cal": 150,
+  "n_test": 757,
+  "R2_this_fit": {
+   "R2": 0.165,
+   "RMSE": 17.5,
+   "MAE": 13.7
+  }
+ }
+}

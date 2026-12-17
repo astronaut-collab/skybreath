@@ -1,0 +1,88 @@
+{
+ "gamma_LOSO": {
+  "g=0 (raw AOD)": {
+   "R2": 0.233,
+   "RMSE": 17.6
+  },
+  "g=0.5 fixed": {
+   "R2": 0.228,
+   "RMSE": 17.6
+  },
+  "g tuned (inner CV)": {
+   "R2": 0.233,
+   "RMSE": 17.6
+  }
+ },
+ "gamma_LOSO_selected": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "gamma_TEMPORAL": {
+  "selected": 0,
+  "g=0": {
+   "R2": 0.255,
+   "RMSE": 16.5
+  },
+  "g=0.5 fixed": {
+   "R2": 0.252,
+   "RMSE": 16.6
+  },
+  "g tuned": {
+   "R2": 0.255,
+   "RMSE": 16.5
+  },
+  "all_gamma": {
+   "0": 0.255,
+   "0.25": 0.253,
+   "0.5": 0.252,
+   "0.75": 0.249,
+   "1.0": 0.245,
+   "1.5": 0.234,
+   "2.0": 0.216
+  }
+ },
+ "bias_TEMPORAL_2024to2025": {
+  "no correction": {
+   "R2": 0.252,
+   "RMSE": 16.6
+  },
+  "station offset (shrink 0)": {
+   "R2": 0.186,
+   "RMSE": 17.3
+  },
+  "station offset (shrink 10)": {
+   "R2": 0.192,
+   "RMSE": 17.2
+  },
+  "station offset (shrink 30)": {
+   "R2": 0.204,
+   "RMSE": 17.1
+  }
+ },
+ "bias_LOSO_with_K_local_days": {
+  "K=0 local days used to calibrate": {
+   "R2": 0.276,
+   "RMSE": 15.0
+  },
+  "K=10 local days used to calibrate": {
+   "R2": 0.091,
+   "RMSE": 16.9
+  },
+  "K=20 local days used to calibrate": {
+   "R2": 0.051,
+   "RMSE": 17.2
+  },
+  "K=40 local days used to calibrate": {
+   "R2": 0.159,
+   "RMSE": 16.2
+  },
+  "n_rows": 1268
+ }
+}
